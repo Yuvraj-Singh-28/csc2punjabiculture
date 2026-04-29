@@ -120,6 +120,19 @@ nav a:hover {
   color: #f1d77a;
 }
 
+.dish-image {
+   border: 1px solid rgba(212,175,55,0.12);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+.dish-image:hover {
+  box-shadow: 0 14px 30px rgba(0,0,0,0.5);
+  border-color: rgba(212,175,55,0.28);;
+}
 .card:hover {
   transform: translateY(-8px);
   box-shadow: 0 14px 30px rgba(0,0,0,0.5);
